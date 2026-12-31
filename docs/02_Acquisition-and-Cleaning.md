@@ -1,0 +1,1 @@
+# Etap 2: akwizycja i czyszczenie
